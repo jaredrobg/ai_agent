@@ -1,0 +1,17 @@
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+[Wed Nov 12 12:25:29.498775 2025] [mpm_winnt:notice] [pid 19968:tid 884] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Wed Nov 12 12:25:29.501221 2025] [mpm_winnt:notice] [pid 19968:tid 884] AH00456: Server built: Apr 21 2020 13:46:54
+[Wed Nov 12 12:25:29.501221 2025] [core:notice] [pid 19968:tid 884] AH00094: Command line: 'C:\\Users\\LENOVO\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/LENOVO/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\LENOVO\\AppData\\Roaming\\Local\\run\\b87LMkp_C\\conf\\apache\\apache2.conf'
+[Wed Nov 12 12:25:29.517477 2025] [mpm_winnt:notice] [pid 19968:tid 884] AH00418: Parent: Created child process 27660
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+[Wed Nov 12 12:25:33.784646 2025] [mpm_winnt:notice] [pid 27660:tid 872] AH00354: Child: Starting 64 worker threads.
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+[Wed Nov 12 23:24:16.431737 2025] [core:warn] [pid 14084:tid 800] AH00098: pid file C:/Users/LENOVO/AppData/Roaming/Local/run/b87LMkp_C/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 12 23:24:16.437747 2025] [mpm_winnt:notice] [pid 14084:tid 800] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Wed Nov 12 23:24:16.437747 2025] [mpm_winnt:notice] [pid 14084:tid 800] AH00456: Server built: Apr 21 2020 13:46:54
+[Wed Nov 12 23:24:16.437747 2025] [core:notice] [pid 14084:tid 800] AH00094: Command line: 'C:\\Users\\LENOVO\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/LENOVO/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\LENOVO\\AppData\\Roaming\\Local\\run\\b87LMkp_C\\conf\\apache\\apache2.conf'
+[Wed Nov 12 23:24:16.446741 2025] [mpm_winnt:notice] [pid 14084:tid 800] AH00418: Parent: Created child process 15448
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::de96:beda:3232:e3af. Set the 'ServerName' directive globally to suppress this message
+[Wed Nov 12 23:24:17.094392 2025] [mpm_winnt:notice] [pid 15448:tid 844] AH00354: Child: Starting 64 worker threads.

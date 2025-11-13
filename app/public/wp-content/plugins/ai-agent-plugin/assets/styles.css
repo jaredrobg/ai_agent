@@ -1,0 +1,54 @@
+button{
+    cursor: pointer;
+}
+#auth_section{
+    display: flex;
+    flex-direction: column;
+}
+.input_section{
+    display: flex;
+    flex-direction: column;
+} 
+.input_section h3{
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+}
+
+.input_section input{
+    width: 60%;
+    height: 20px;
+    margin: 5px auto;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid #ccc;
+    padding: 5px 7px;
+}
+.input_section textarea{
+    width: 60%;
+    height: 50px;
+    margin: 5px auto;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid #ccc;
+    padding: 5px 7px;
+}
+.input_section button{
+    margin: 15px auto;
+    padding: 10px 15px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    background-color: #4A87C2;
+    color: #fff;
+}
+
+#toggle_button{
+    margin: 15px auto;
+    padding: 7px 10px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    background-color: #F0F0F0;
+    color: #222;
+}

@@ -1,0 +1,28 @@
+<div id="ai_agent_app">
+
+  <div id="auth_section">
+    <div id="register_section" class="input_section">
+        <h3>Register</h3>
+        <input id="reg_user" placeholder="Username">
+        <input id="reg_pass" type="password" placeholder="Password">
+        <button id="register_button">Register</button>
+    </div>
+
+    <div id="login_section" class="input_section">
+        <h3>Login</h3>
+        <input id="login_user" placeholder="Username">
+        <input id="login_pass" type="password" placeholder="Password">
+        <button id="login_button">Login</button>
+    </div>
+
+    <button id="toggle_button"></button>
+  </div>
+
+  <div id="agent_section" style="display:none;" class="input_section">
+    <h3>Ask the AI</h3>
+    <textarea id="question" placeholder="Type your question..."></textarea>
+    <button id="ask_button">Ask</button>
+    <p><strong>Response:</strong></p>
+    <pre id="response" style="max-width: 500px;"></pre>
+  </div>
+</div>
